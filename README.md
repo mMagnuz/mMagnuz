@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Estudante de Análise e Desenvolvimento de Sistemas na FIAP e atualmente focado nos meus estudos em desenvolvimento FullStack.
+Estudante de Análise e Desenvolvimento de Sistemas na FIAP e com foco em desenvolvimento FullStack.
 
 Tenho experiência prática com as linguagens/frameworks React, JavaScript, Java + Spring e Phyton, com projetos utilizando MySQL, PostgreSQL e Oracle. Git para versionamento e prototipação UI/UX utilizando o Figma. Busco constantemente transformar teoria em projetos reais, desenvolvendo aplicações para resolver algum problema e inovar, sempre prezando pela segurança, otimização e experiência do usuário.
 
